@@ -1,0 +1,7 @@
+
+services:
+  - type: web
+    name: group18-fraud-dashboard
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:server
